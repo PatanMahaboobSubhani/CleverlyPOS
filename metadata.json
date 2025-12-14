@@ -1,0 +1,7 @@
+{
+  "name": "CleverlyPOS",
+  "description": "A mobile-first, offline-capable Point of Sale and inventory management application for small businesses. Features smart AI insights, quick billing, and comprehensive reporting.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
